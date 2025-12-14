@@ -1,0 +1,42 @@
+
+Voice + Text Chatbot (Beginner Version)
+
+📌 Description:
+This is a beginner-friendly Python chatbot that can answer software-related FAQs using both voice and text input.
+
+📁 Files Required:
+1. software_chatbot.py  --> Main chatbot script
+2. faq.json              --> JSON file with question-answer pairs
+
+🛠️ How to Run:
+
+Step 1: Make sure you have Python installed.
+Step 2: Install the required libraries (only once):
+
+    pip install speechrecognition
+    pip install pyttsx3
+    pip install pyaudio
+
+Note: If PyAudio gives an error, search "install PyAudio for Windows" and download the .whl file for your version.
+
+Step 3: Make sure the following files are in the **same folder**:
+    ✅ software_chatbot.py
+    ✅ faq.json
+
+Step 4: Open terminal or PowerShell in that folder.
+Step 5: Run the script using:
+
+    python software_chatbot.py
+
+Step 6: When asked:
+    👉 Type `voice` to use microphone
+    👉 Type `text` to type questions
+
+Step 7: To stop the chatbot, type:
+
+    exit  OR  quit  OR  bye
+
+✅ Enjoy chatting with your Python bot!
+
+📧 Help:
+If you face any issues, check if your microphone works or if the `faq.json` file is in the correct location.
